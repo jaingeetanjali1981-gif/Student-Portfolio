@@ -1,0 +1,203 @@
+ 
+/* Universal selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Element selector */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f5fc;
+    color: #26364d;
+}
+
+/* Header */
+header {
+    background-color: #153b68;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* Navigation */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    background-color: #376da8;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #8062bd;
+}
+
+/* Main */
+main {
+    width: 85%;
+    margin: 30px auto;
+}
+
+/* Course information */
+.course-card {
+    background-color: white;
+    border: 3px solid #376da8;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.course-card h2 {
+    color: #153b68;
+    font-size: 26px;
+}
+
+.course-card img {
+    display: block;
+    width: 80%;
+    max-width: 500px;
+    height: 280px;
+    object-fit: cover;
+    margin: 20px auto;
+    border: 3px solid #b5c9e2;
+    border-radius: 10px;
+}
+
+/* Course details */
+.details {
+    text-align: left;
+    line-height: 1.8;
+}
+
+.details p {
+    display: block;
+    font-size: 17px;
+}
+
+/* Inline display */
+.details strong {
+    display: inline;
+    color: #153b68;
+}
+
+/* Website link */
+.college-link {
+    display: inline-block;
+    background-color: #376da8;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 6px;
+}
+
+.college-link:hover {
+    background-color: #8062bd;
+}
+
+/* Content sections */
+.content-box {
+    background-color: white;
+    border: 2px solid #b5c9e2;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 25px auto;
+}
+
+.content-box h2 {
+    color: #153b68;
+    font-size: 23px;
+}
+
+/* Lists */
+ul, ol {
+    padding-left: 30px;
+}
+
+li {
+    padding: 8px;
+    font-size: 16px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #7894b5;
+    padding: 13px;
+    text-align: center;
+}
+
+th {
+    background-color: #153b68;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #eaf1fa;
+}
+
+/* Note */
+.note {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    background-color: #153b68;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+
+    main {
+        width: 94%;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        padding: 8px;
+    }
+
+    .course-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
